@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/Aman-Builds/DSA/tree/master/0066-plus-one) |
 | [0128-longest-consecutive-sequence](https://github.com/Aman-Builds/DSA/tree/master/0128-longest-consecutive-sequence) |
 ## Hash Table
 |  |
@@ -13,4 +14,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Aman-Builds/DSA/tree/master/0128-longest-consecutive-sequence) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/Aman-Builds/DSA/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
