@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/Aman-Builds/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0043-multiply-strings](https://github.com/Aman-Builds/DSA/tree/master/0043-multiply-strings) |
 | [0415-add-strings](https://github.com/Aman-Builds/DSA/tree/master/0415-add-strings) |
 ## Simulation
