@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Aman-Builds/DSA/tree/master/0002-add-two-numbers) |
 | [0043-multiply-strings](https://github.com/Aman-Builds/DSA/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/Aman-Builds/DSA/tree/master/0066-plus-one) |
+| [0415-add-strings](https://github.com/Aman-Builds/DSA/tree/master/0415-add-strings) |
 ## Linked List
 |  |
 | ------- |
@@ -32,8 +33,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Aman-Builds/DSA/tree/master/0043-multiply-strings) |
+| [0415-add-strings](https://github.com/Aman-Builds/DSA/tree/master/0415-add-strings) |
 ## Simulation
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Aman-Builds/DSA/tree/master/0043-multiply-strings) |
+| [0415-add-strings](https://github.com/Aman-Builds/DSA/tree/master/0415-add-strings) |
 <!---LeetCode Topics End-->
