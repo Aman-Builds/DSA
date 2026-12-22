@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Aman-Builds/DSA/tree/master/0066-plus-one) |
 | [0128-longest-consecutive-sequence](https://github.com/Aman-Builds/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [3206-alternating-groups-i](https://github.com/Aman-Builds/DSA/tree/master/3206-alternating-groups-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/Aman-Builds/DSA/tree/master/0043-multiply-strings) |
 | [0415-add-strings](https://github.com/Aman-Builds/DSA/tree/master/0415-add-strings) |
+## Sliding Window
+|  |
+| ------- |
+| [3206-alternating-groups-i](https://github.com/Aman-Builds/DSA/tree/master/3206-alternating-groups-i) |
 <!---LeetCode Topics End-->
